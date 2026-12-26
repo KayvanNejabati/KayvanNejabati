@@ -104,6 +104,21 @@ sound before it is repaired and looped in code.
 
 **Explore:** [repository](https://github.com/zenouz-ai/other-peoples-windows) · [project page](https://zenouz.ai/projects/other-peoples-windows/) · [film](https://youtu.be/0D90ZbpSdlI) · [findings](https://github.com/zenouz-ai/other-peoples-windows/blob/main/docs/FINDINGS.md)
 
+### [The Loom of Verrow](https://zenouz.ai/projects/loom-of-verrow/)
+
+<a href="https://zenouz.ai/projects/loom-of-verrow/">
+  <img src="branding/readme/loom-of-verrow.jpg" width="100%" alt="The Loom of Verrow, a still from the film: young engineers in dark clothes lean over a machine whose light falls on their faces, in teal and mustard screenprint style" />
+</a>
+
+A 24-minute animated fable, adapted from my own book and made by one person with
+generative AI. A great House sells a machine that nobody can explain. The pictures,
+moving shots, and voices are AI-generated; every spoken word comes from the book, and
+code checks each line against it. New spending was about $41.
+
+**Explore:** [how it was made](https://zenouz.ai/projects/loom-of-verrow/)
+
+<sub>The film is finished and not yet public. All rights reserved.</sub>
+
 ## Research and publications
 
 - **Pure mathematics:** [Skew braces and Hopf-Galois structures of Heisenberg type](https://doi.org/10.1016/j.jalgebra.2019.01.012), *Journal of Algebra* 524 (2019); PhD thesis [On Hopf-Galois structures and skew braces of order p³](https://ore.exeter.ac.uk/repository/handle/10871/32248), University of Exeter (2018)
@@ -114,7 +129,7 @@ sound before it is repaired and looped in code.
 
 ## Research builds
 
-Five focused builds test reusable ideas before they become product claims.
+Six focused builds test reusable ideas before they become product claims.
 
 ### [ZenRate](https://zenouz.ai/writing/zenrate-agentic-pricing/)
 
@@ -165,6 +180,16 @@ and explicit promotion gates.
 A ROS 2 and Gazebo digital twin for a wildlife-safe canal-cleaning robot. Hardware
 spend stays locked until the simulated system can hold station, detect litter,
 complete its mission, and stop safely for wildlife.
+
+### [Matroid grid RL](https://zenouz.ai/writing/matroid-grid-rl-negative-result/)
+
+<a href="https://zenouz.ai/writing/matroid-grid-rl-negative-result/">
+  <img src="branding/readme/matroid-grid-rl.png" width="100%" alt="Matroid grid RL project poster: the IEEE 14-bus test grid with one spanning tree in gold, and the published result that learning was not faster" />
+</a>
+
+A pre-registered study of whether a cheap connectivity check from graph theory helps a
+reinforcement-learning agent learn to run a power grid faster. The check is verified and
+needs no power-flow solver, but learning was not faster. The negative result is published.
 
 ## Core stack
 
