@@ -42,7 +42,7 @@ evaluation, and auditability.
 ### [ZenInvest](https://github.com/zenouz-ai/zeninvest)
 
 <a href="https://github.com/zenouz-ai/zeninvest">
-  <img src="branding/readme/zeninvest.png" width="100%" alt="ZenInvest project poster: three AI models and fixed rules, and the published result, 37.8% winning trades against about 57% needed to break even" />
+  <img src="branding/readme/zeninvest.png" width="100%" alt="ZenInvest project poster: a committee of three AI models and fixed risk rules, with the published result, 37.8% winning trades against about 57% needed to break even" />
 </a>
 
 An open, audited experiment in where LLMs add value to investment decisions.
@@ -75,7 +75,7 @@ actions under operator control.
 ### [Skew braces of order p³](https://github.com/zenouz-ai/skew-braces-p3)
 
 <a href="https://github.com/zenouz-ai/skew-braces-p3">
-  <img src="branding/readme/skew-braces.png" width="100%" alt="Skew braces of order p³: the symmetric table of results beside a drawing of the Heisenberg group with 125 elements" />
+  <img src="branding/readme/skew-braces.png" width="100%" alt="Skew braces of order p³: the symmetric table of results beside the Heisenberg group with 125 elements and its mirror image in a bronze gear ring" />
 </a>
 
 My PhD thesis in pure mathematics, reworked with AI agents and checked by the
@@ -139,7 +139,7 @@ append-only decision ledger.
 ### [ZenArena](https://zenouz.ai/writing/zenarena-governed-memory/)
 
 <a href="https://zenouz.ai/writing/zenarena-governed-memory/">
-  <img src="branding/readme/zenarena.png" width="100%" alt="ZenArena project poster: a chess position and the five conditions of the memory experiment, with no result claimed yet" />
+  <img src="branding/readme/zenarena.png" width="100%" alt="ZenArena project poster: can a frozen AI model play better chess from memory alone? Research in progress, with no result claimed yet" />
 </a>
 
 A falsifiable research platform testing whether a frozen model can improve
