@@ -32,8 +32,8 @@ evaluation, and auditability.
 
 - Director of AI in a Chief Data Office in commercial insurance, leading enterprise AI strategy and governance
 - Built and led a 10-person AI and data science function in FTSE-100 financial services, managing a £1M+ budget and delivering £2M+ realised commercial value
-- Led agentic AI strategy and delivery in Big Four consulting across energy, utilities, and other regulated sectors
-- Forum Innovation Award 2026, Dataiku Summit 2025 speaker, and AI advisor to retail executive leadership
+- Led agentic AI strategy and delivery in Big Four consulting for energy and utilities clients
+- Forum Innovation Award 2026, Dataiku Summit 2025 speaker, and AI advisor to the retail division's executives in FTSE-100 financial services
 - Former university lecturer in mathematics, statistics, and machine learning, teaching 400+ students per term
 - Maintains two open-source systems, an open formal proof project in pure mathematics, an open generative video artwork, the open pipeline behind an animated film, two working papers, two new mathematics preprints, and a set of documented research builds
 
@@ -46,8 +46,8 @@ evaluation, and auditability.
 </a>
 
 An open, audited experiment in where LLMs add value to investment decisions.
-A multi-LLM committee traded a paper account for six months and showed no entry
-edge; the evidence is published as a working paper. The redesign, ZEN-2, would test a
+A multi-LLM committee traded a paper account for six months, and an audit of 278
+realised trades found no evidence of an entry edge; the result is published as a working paper. The redesign, ZEN-2, would test a
 thesis-driven agent against index and rules-only arms under a decision rule
 frozen in advance, while deterministic Python keeps the veto and audit trail.
 Live operation has been paused since December 2026, and the project is kept as an
