@@ -104,7 +104,7 @@ sound before it is repaired and looped in code.
 
 **Explore:** [repository](https://github.com/zenouz-ai/other-peoples-windows) · [project page](https://zenouz.ai/projects/other-peoples-windows/) · [film](https://youtu.be/0D90ZbpSdlI) · [findings](https://github.com/zenouz-ai/other-peoples-windows/blob/main/docs/FINDINGS.md)
 
-### [The Loom of Verrow](https://zenouz.ai/projects/loom-of-verrow/)
+### [The Loom of Verrow](https://github.com/zenouz-ai/loom-of-verrow)
 
 <a href="https://zenouz.ai/projects/loom-of-verrow/">
   <img src="branding/readme/loom-of-verrow.jpg" width="100%" alt="The Loom of Verrow, a still from the film: young engineers in dark clothes lean over a machine whose light falls on their faces, in teal and mustard screenprint style" />
@@ -115,9 +115,10 @@ generative AI. A great House sells a machine that nobody can explain. The pictur
 moving shots, and voices are AI-generated; every spoken word comes from the book, and
 code checks each line against it. New spending was about $41.
 
-**Explore:** [how it was made](https://zenouz.ai/projects/loom-of-verrow/)
+**Pattern:** every line checked against the book · a dry run and a budget before every paid call · costs and failures published<br/>
+**Explore:** [repository](https://github.com/zenouz-ai/loom-of-verrow) · [how it was made](https://zenouz.ai/projects/loom-of-verrow/) · [findings](https://github.com/zenouz-ai/loom-of-verrow/blob/main/docs/FINDINGS.md)
 
-<sub>The film is finished and not yet public. All rights reserved.</sub>
+<sub>The film is finished and not yet public. Code under MIT; the film and book are all rights reserved.</sub>
 
 ## Research and publications
 
