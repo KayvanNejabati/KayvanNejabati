@@ -35,7 +35,7 @@ evaluation, and auditability.
 - Led agentic AI strategy and delivery in Big Four consulting for energy and utilities clients
 - Forum Innovation Award 2026, Dataiku Summit 2025 speaker, and AI advisor to the retail division's executives in FTSE-100 financial services
 - Former university lecturer in mathematics, statistics, and machine learning, teaching 400+ students per term
-- Maintains two open-source systems, an open formal proof project in pure mathematics, an open generative video artwork, the open pipeline behind an animated film, two working papers, two new mathematics preprints, and a set of documented research builds
+- Maintains two open-source systems, an open formal proof project in pure mathematics, an open generative video artwork, the open pipelines behind two animated films, two working papers, two new mathematics preprints, and a set of documented research builds
 
 ## Open-source systems
 
@@ -119,6 +119,23 @@ code checks each line against it. New spending was about $41.
 **Explore:** [repository](https://github.com/zenouz-ai/loom-of-verrow) · [how it was made](https://zenouz.ai/projects/loom-of-verrow/) · [findings](https://github.com/zenouz-ai/loom-of-verrow/blob/main/docs/FINDINGS.md)
 
 <sub>The film is finished and not yet public. Code under MIT; the film and book are all rights reserved.</sub>
+
+### [Ah Innocent People of the Mountains](https://github.com/zenouz-ai/innocent-people)
+
+<a href="https://zenouz.ai/projects/innocent-people/">
+  <img src="branding/readme/innocent-people.jpg" width="100%" alt="Ah Innocent People of the Mountains, a still from the film: a hooded figure in charcoal wool stands in a doorway, seen from behind, and a crowd of small felt puppets in bright colours have all turned to look" />
+</a>
+
+A five-minute puppet film from my own story in verse, made by one person with
+generative AI. A man climbs with no map, harness or suncream; a crowd that has
+everything watches one another. The pictures, some of the movement, and the voices are
+AI-generated; the words were written in 2021 without AI, and code checks that every one
+is spoken. New spending was about $5.
+
+**Pattern:** the whole story spoken, unchanged · code moves what the video model could not · costs and failures published<br/>
+**Explore:** [repository](https://github.com/zenouz-ai/innocent-people) · [how it was made](https://zenouz.ai/projects/innocent-people/) · [findings](https://github.com/zenouz-ai/innocent-people/blob/main/docs/FINDINGS.md)
+
+<sub>No puppets were built. The film is finished and not yet public. Code under MIT; the film and story are all rights reserved.</sub>
 
 ## Research builds
 
