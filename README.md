@@ -84,7 +84,7 @@ duality that explains why its tables are symmetric. A second paper records how
 the agents were organised, with the time, the tokens and the errors.
 
 **Pattern:** AI writes the formal proofs · Lean checks them · a person chooses the questions and approves the main statements<br/>
-**Explore:** [repository](https://github.com/zenouz-ai/skew-braces-p3) · [paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/paper/main.pdf) · [project brief](https://zenouz.ai/writing/skew-braces-thesis-to-lean/) · [process paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/process/main.pdf) · [archive](https://doi.org/10.5281/zenodo.25665168)
+**Explore:** [repository](https://github.com/zenouz-ai/skew-braces-p3) · [paper on arXiv](https://arxiv.org/abs/2612.43968) · [project brief](https://zenouz.ai/writing/skew-braces-thesis-to-lean/) · [process paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/process/main.pdf) · [archive](https://doi.org/10.5281/zenodo.25665168)
 
 <sub>Preprints, not yet peer reviewed.</sub>
 
@@ -139,7 +139,7 @@ is spoken. New spending was about $5.
 
 ## Research builds
 
-Six focused builds test reusable ideas before they become product claims.
+Seven focused builds test reusable ideas before they become product claims.
 
 ### [ZenRate](https://zenouz.ai/writing/zenrate-agentic-pricing/)
 
@@ -201,13 +201,23 @@ A pre-registered study of whether a cheap connectivity check from graph theory h
 reinforcement-learning agent learn to run a power grid faster. The check is verified and
 needs no power-flow solver, but learning was not faster. The negative result is published.
 
+### [Insurance models](https://zenouz.ai/writing/insurance-foundation-model-ranking/)
+
+<a href="https://zenouz.ai/writing/insurance-foundation-model-ranking/">
+  <img src="branding/readme/insurance-models.jpg" width="100%" alt="Insurance models project poster: an antique calculating machine and a glowing neural network almost level on brass scales. The result is mixed: better in 49 of 67 French tests, unclear in Belgium" />
+</a>
+
+A study of whether a pre-trained foundation model for tables ranks motor insurance
+risks better than a tuned version of the standard pricing model. It did on French data, the
+Belgian result is unclear, and its prices were too low on both. Public data only.
+
 ## Research and publications
 
-- **Pure mathematics:** [Skew braces and Hopf-Galois structures of Heisenberg type](https://doi.org/10.1016/j.jalgebra.2019.01.012), *Journal of Algebra* 524 (2019); PhD thesis [On Hopf-Galois structures and skew braces of order p³](https://ore.exeter.ac.uk/repository/handle/10871/32248), University of Exeter (2018)
-- **Mathematics preprints (2026):** [Skew braces of order p³: a uniform classification, a duality, and a formal proof](https://github.com/zenouz-ai/skew-braces-p3/blob/main/paper/main.pdf) and [From a thesis to Lean and back](https://github.com/zenouz-ai/skew-braces-p3/blob/main/process/main.pdf), not yet peer reviewed
-- **Earlier preprint:** [Some braces of cardinality p⁴ and related Hopf-Galois extensions](https://arxiv.org/abs/2106.13735), with D. Puljić and A. Smoktunowicz (2021)
+- **Pure mathematics:** [Skew braces and Hopf-Galois structures of Heisenberg type](https://doi.org/10.1016/j.jalgebra.2019.01.012), *Journal of Algebra* 524 (2019); [Some braces of cardinality p⁴ and related Hopf-Galois extensions](https://nyjm.albany.edu/j/2022/28-19.html), with D. Puljić and A. Smoktunowicz, *New York Journal of Mathematics* 28 (2022); PhD thesis [On Hopf-Galois structures and skew braces of order p³](https://ore.exeter.ac.uk/repository/handle/10871/32248), University of Exeter (2018)
+- **Mathematics preprints (2026):** [Skew braces of order p³: a uniform classification, a duality, and a formal proof](https://arxiv.org/abs/2612.43968) (arXiv:2612.43968) and [From a thesis to Lean and back](https://github.com/zenouz-ai/skew-braces-p3/blob/main/process/main.pdf), not yet peer reviewed
 - **Working papers:** [Where LLMs actually add value](https://github.com/zenouz-ai/zeninvest/blob/main/docs/HONEST_AI_VALUE_REVIEW.md) (ZenInvest) and [Grounded, not automated](https://github.com/zenouz-ai/zengrowth/blob/main/output/pdf/zengrowth-grounded-not-automated-v0.4.pdf) (ZenGrowth)
 - **Pre-registered study:** [a solver-free graph-theoretic mask for grid-control RL](https://zenouz.ai/writing/matroid-grid-rl-negative-result/), reported as a negative result
+- **Insurance study:** [a foundation model against the standard pricing method](https://zenouz.ai/writing/insurance-foundation-model-ranking/), with a mixed result
 - **Everything in one place:** [zenouz.ai/research](https://zenouz.ai/research/)
 
 ## Core stack
